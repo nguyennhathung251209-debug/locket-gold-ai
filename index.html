@@ -635,7 +635,7 @@
   
   /* ===== Trợ lý AI NhatHungGOLD - giao diện tím ===== */
   #nhg-chat-launcher{
-    position:fixed;right:22px;bottom:22px;z-index:9000;width:62px;height:62px;
+    position:fixed;left:22px;bottom:22px;z-index:9000;width:62px;height:62px;
     border:1px solid rgba(255,255,255,.55);border-radius:50%;
     color:#fff;background:linear-gradient(135deg,#b78cff,#7541c8);
     box-shadow:0 12px 34px rgba(87,45,153,.48);cursor:pointer;
@@ -644,7 +644,7 @@
   }
   #nhg-chat-launcher:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(87,45,153,.6)}
   #nhg-chat-panel{
-    position:fixed;right:22px;bottom:96px;z-index:9001;width:min(390px,calc(100vw - 28px));
+    position:fixed;left:22px;bottom:96px;z-index:9001;width:min(390px,calc(100vw - 28px));
     height:min(590px,calc(100dvh - 125px));display:none;flex-direction:column;overflow:hidden;
     border:1px solid rgba(220,197,255,.65);border-radius:24px;
     background:linear-gradient(160deg,#28183e,#1d1530 68%,#291943);
@@ -682,8 +682,8 @@
   .nhg-typing i:nth-child(2){animation-delay:.2s}.nhg-typing i:nth-child(3){animation-delay:.4s}
   @keyframes nhgDot{to{opacity:.3;transform:translateY(-3px)}}
   @media(max-width:520px){
-    #nhg-chat-launcher{right:15px;bottom:15px;width:58px;height:58px}
-    #nhg-chat-panel{right:10px;bottom:83px;width:calc(100vw - 20px);height:min(620px,calc(100dvh - 105px));border-radius:21px}
+    #nhg-chat-launcher{left:15px;bottom:15px;width:58px;height:58px}
+    #nhg-chat-panel{left:10px;bottom:83px;width:calc(100vw - 20px);height:min(620px,calc(100dvh - 105px));border-radius:21px}
   }
   @media(prefers-reduced-motion:reduce){#nhg-chat-panel.nhg-open{animation:none}.nhg-typing i{animation:none}}
 
